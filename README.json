@@ -47,7 +47,7 @@
             "open_issues": 27,
             "owner": "ijjk",
             "repo": "notion-blog",
-            "stars": 3854,
+            "stars": 3853,
             "topics": [
               "nextjs",
               "notion",
@@ -181,7 +181,7 @@
             "open_issues": 142,
             "owner": "notion-enhancer",
             "repo": "notion-enhancer",
-            "stars": 5039,
+            "stars": 5038,
             "topics": [
               "chrome",
               "chrome-extension",
@@ -219,7 +219,7 @@
             "id": 542566956,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:58:56Z",
+            "last_commit": "2026-11-29T01:38:30Z",
             "open_issues": 1,
             "owner": "LitoMore",
             "repo": "simple-icons-cdn",
@@ -367,7 +367,7 @@
             "open_issues": 189,
             "owner": "NotionX",
             "repo": "react-notion-x",
-            "stars": 5441,
+            "stars": 5440,
             "topics": [
               "nextjs",
               "notion",
@@ -420,7 +420,7 @@
             "open_issues": 24,
             "owner": "janniks",
             "repo": "vue-notion",
-            "stars": 919,
+            "stars": 918,
             "topics": [
               "cms",
               "notion",
@@ -457,7 +457,7 @@
             "open_issues": 63,
             "owner": "makenotion",
             "repo": "notion-sdk-js",
-            "stars": 5692,
+            "stars": 5691,
             "topics": [
               "api",
               "api-client",
@@ -485,7 +485,7 @@
             "open_issues": 189,
             "owner": "NotionX",
             "repo": "react-notion-x",
-            "stars": 5441,
+            "stars": 5440,
             "topics": [
               "nextjs",
               "notion",
@@ -934,7 +934,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:22:34.593Z",
+    "last_updated": "2026-11-29T02:21:29.450Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Notion related things.",
@@ -946,7 +946,7 @@
       "open_issues": 49,
       "owner": "spencerpauly",
       "repo": "awesome-notion",
-      "stars": 850,
+      "stars": 849,
       "topics": [
         "awesome-list",
         "notion"
