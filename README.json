@@ -19,7 +19,7 @@
             "open_issues": 155,
             "owner": "transitive-bullshit",
             "repo": "nextjs-notion-starter-kit",
-            "stars": 7041,
+            "stars": 7040,
             "topics": [
               "blog",
               "nextjs",
@@ -74,7 +74,7 @@
             "open_issues": 23,
             "owner": "dragonman225",
             "repo": "notablog",
-            "stars": 681,
+            "stars": 680,
             "topics": [
               "blog",
               "blog-engine",
@@ -219,7 +219,7 @@
             "id": 542566956,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T01:38:30Z",
+            "last_commit": "2026-11-29T10:16:33Z",
             "open_issues": 1,
             "owner": "LitoMore",
             "repo": "simple-icons-cdn",
@@ -331,7 +331,7 @@
             "open_issues": 9,
             "owner": "Myastr0",
             "repo": "mk-notes",
-            "stars": 124,
+            "stars": 125,
             "topics": [
               "cli",
               "knowledge",
@@ -367,7 +367,7 @@
             "open_issues": 189,
             "owner": "NotionX",
             "repo": "react-notion-x",
-            "stars": 5440,
+            "stars": 5439,
             "topics": [
               "nextjs",
               "notion",
@@ -420,7 +420,7 @@
             "open_issues": 24,
             "owner": "janniks",
             "repo": "vue-notion",
-            "stars": 918,
+            "stars": 917,
             "topics": [
               "cms",
               "notion",
@@ -485,7 +485,7 @@
             "open_issues": 189,
             "owner": "NotionX",
             "repo": "react-notion-x",
-            "stars": 5440,
+            "stars": 5439,
             "topics": [
               "nextjs",
               "notion",
@@ -564,7 +564,7 @@
             "open_issues": 0,
             "owner": "kjk",
             "repo": "notionapi",
-            "stars": 1839,
+            "stars": 1838,
             "topics": []
           },
           "first_seen": "2026-08-28T05:29:57.543Z"
@@ -777,7 +777,7 @@
             "open_issues": 12,
             "owner": "asnunes",
             "repo": "notion-page-to-html",
-            "stars": 171,
+            "stars": 172,
             "topics": [
               "equation",
               "html",
@@ -803,7 +803,7 @@
             "open_issues": 0,
             "owner": "TomFrankly",
             "repo": "notion-helper",
-            "stars": 96,
+            "stars": 97,
             "topics": []
           },
           "first_seen": "2026-08-28T05:29:57.543Z"
@@ -934,7 +934,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:21:29.450Z",
+    "last_updated": "2026-11-30T02:47:12.704Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Notion related things.",
@@ -946,7 +946,7 @@
       "open_issues": 49,
       "owner": "spencerpauly",
       "repo": "awesome-notion",
-      "stars": 849,
+      "stars": 850,
       "topics": [
         "awesome-list",
         "notion"
